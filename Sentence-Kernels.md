@@ -24,7 +24,9 @@ Closely related to synecdoche, **metonymy** results from using an aspect or clos
 
 ## Equating things with linking verbs
 
-TODO
+> This _gets_ tricky (16).
+
+Emphasis lies usually at the end of the sentence. These structures with linking verbs make that verb connect a subject to a predicate without creating action; the predicate had better contain some real news.
 
 ## Intransitives
 
