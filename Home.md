@@ -1,1 +1,1 @@
-Notes and thoughts based off of a reading of Virginia Tufte's Artful Sentences: Syntax and Style.
+Notes based off of a reading of Virginia Tufte's Artful Sentences: Syntax and Style.
