@@ -1,6 +1,6 @@
 ## Typology of noun phrase components
 
-## Just a noun
+### Just a noun
 
 > _She_ ran to _it_.
 
@@ -29,3 +29,13 @@ Here, a proposition has been used as a noun (nominalized).
 
 > There is satisfaction in turning _the dubious_ right around, inverting their beliefs, converting the masses one debate at a time.
 
+
+### A full clause
+
+A dependent clause creates an entire noun phrase:
+
+> What drugs gave me was this: _a perfect solution to all of my problems_.
+
+## Where does the noun phrase go?
+
+TODO
