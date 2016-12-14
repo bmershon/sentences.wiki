@@ -2,7 +2,7 @@
 
 ## Just a noun
 
-> _I_ ran to _it_.
+> _She_ ran to _it_.
 
 ### Gerund
 
@@ -19,4 +19,13 @@ Serving to rename a noun right beside it:
 > _A dog_ ran across the tracks.
 
 > I jumped at the chance to meet _the politician_.
+
+
+### Nominalized parts of speech
+
+Here, a proposition has been used as a noun (nominalized).
+
+> I didn't really have _a where_ to be.
+
+> There is satisfaction in turning _the dubious_ right around, inverting their beliefs, converting the masses one debate at a time.
 
