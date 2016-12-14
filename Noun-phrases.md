@@ -20,7 +20,6 @@ Serving to rename a noun right beside it:
 
 > I jumped at the chance to meet _the politician_.
 
-
 ### Nominalized parts of speech
 
 Here, a proposition has been used as a noun (nominalized).
@@ -28,7 +27,6 @@ Here, a proposition has been used as a noun (nominalized).
 > I didn't really have _a where_ to be.
 
 > There is satisfaction in turning _the dubious_ right around, inverting their beliefs, converting the masses one debate at a time.
-
 
 ### A full clause
 
