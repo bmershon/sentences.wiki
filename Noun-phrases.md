@@ -33,7 +33,3 @@ Here, a proposition has been used as a noun (nominalized).
 A dependent clause creates an entire noun phrase:
 
 > What drugs gave me was this: _a perfect solution to all of my problems_.
-
-## Where does the noun phrase go?
-
-TODO
