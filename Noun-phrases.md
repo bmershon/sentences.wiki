@@ -54,4 +54,15 @@ Pronoun equated with a noun phrase (determiner + noun).
 
 ### Objective complement
 
-> They called him _simple_. But to me, he was a boy _enlightened_.
+> They called him _simple_. But to me, he was a boy _enlightened_.]
+
+### Modifying neighbors
+
+> It is not posible to leave this topic without some consideration for the *reproductive rights debate*.
+
+*reproductive rights debate* has the following nesting:
+
+```
+[[reproductive -> rights] -> debate]
+```
+
