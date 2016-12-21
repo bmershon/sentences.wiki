@@ -51,3 +51,7 @@ Such nouns tend to be left lightweight. Apparently it becomes a bit confusing an
 Pronoun equated with a noun phrase (determiner + noun).
 
 > She was *the rain*.
+
+### Objective complement
+
+> They called him _simple_. But to me, he was a boy _enlightened_.
