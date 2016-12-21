@@ -66,3 +66,10 @@ Pronoun equated with a noun phrase (determiner + noun).
 [[reproductive -> rights] -> debate]
 ```
 
+### Adjectival noun
+
+> The _pursuit_ car followed them.
+
+### Adverbial noun
+
+> He ran _the circuitous way through town_ to get his carton of cigarettes each morning; otherwise he would feel guilty.
