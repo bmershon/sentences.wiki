@@ -36,6 +36,6 @@ A dependent clause creates an entire noun phrase:
 
 ### Predicate Nominative.
 
-The noun (or noun phrase) that brings a *be* equation home:
+The noun (or noun phrase) that brings a *be* equation home. The predicate nominative complements the linking verb.
 
 > A wheel is *the fundamental innovation in terrestrial locomotion*.
