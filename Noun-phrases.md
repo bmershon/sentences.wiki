@@ -39,3 +39,9 @@ A dependent clause creates an entire noun phrase:
 The noun (or noun phrase) that brings a *be* equation home. The predicate nominative complements the linking verb.
 
 > A wheel is *the fundamental innovation in terrestrial locomotion*.
+
+### Noun as indirect object
+
+Such nouns tend to be left lightweight:
+
+> I thought he could make _me_ a pilot by now.
