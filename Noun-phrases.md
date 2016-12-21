@@ -58,7 +58,7 @@ Pronoun equated with a noun phrase (determiner + noun).
 
 ### Modifying neighbors
 
-> It is not posible to leave this topic without some consideration for the *reproductive rights debate*.
+> It is not posible to leave this topic without some consideration for the *reproductive rights debate* (41).
 
 *reproductive rights debate* has the following nesting:
 
