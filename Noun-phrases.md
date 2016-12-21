@@ -33,3 +33,9 @@ Here, a proposition has been used as a noun (nominalized).
 A dependent clause creates an entire noun phrase:
 
 > What drugs gave me was this: _a perfect solution to all of my problems_.
+
+### Predicate Nominative.
+
+The noun (or noun phrase) that brings a *be* equation home:
+
+> A wheel is *the fundamental innovation in terrestrial locomotion*.
