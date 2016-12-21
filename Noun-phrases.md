@@ -42,6 +42,6 @@ The noun (or noun phrase) that brings a *be* equation home. The predicate nomina
 
 ### Noun as indirect object
 
-Such nouns tend to be left lightweight:
+Such nouns tend to be left lightweight. Apparently it becomes a bit confusing and awkward to expand greatly on the indirect object of a clause, at least in English.
 
 > I thought he could make _me_ a pilot by now.
